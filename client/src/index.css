@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-wine-950 text-wine-100 min-h-screen;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-wine-600 hover:bg-wine-500 text-white font-semibold py-2 px-5 rounded-lg transition-colors duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-secondary {
+    @apply bg-wine-900 hover:bg-wine-800 text-wine-200 font-semibold py-2 px-5 rounded-lg border border-wine-700 transition-colors duration-200;
+  }
+  .card {
+    @apply bg-wine-900 border border-wine-800 rounded-xl overflow-hidden;
+  }
+  .badge {
+    @apply text-xs font-semibold px-2 py-0.5 rounded-full uppercase tracking-wide;
+  }
+}
